@@ -608,6 +608,21 @@ h1 {
     color: var(--text);
 }
 
+.project-badge {
+    display: inline-block;
+
+    margin-right: 8px;
+    padding: 2px 8px;
+
+    border: 1px solid var(--accent);
+
+    color: var(--accent);
+
+    font-size: 0.6rem;
+    letter-spacing: 0.14em;
+    vertical-align: 1px;
+}
+
 .project-role strong {
     color: var(--accent);
 }
