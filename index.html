@@ -3,21 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Tristan Germain - Game Developer Portfolio">
+    <meta name="description" content="Tristan Germain, game programming student. Games made in C++, Unreal Engine 5 and Unity.">
     <title>Tristan Germain | Game Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="skip-link" href="#projects">Skip to projects</a>
+
     <header class="header">
-        <a class="logo" href="#home">Tristan Germain </a>
+        <a class="logo" href="#home">Tristan Germain</a>
 
         <nav class="nav" id="nav">
-            <a href="#home">Home</a>
             <a href="#projects">Projects</a>
-            <a href="#links">My Links</a>
+            <a href="#about">About</a>
+            <a href="#links">Contact</a>
         </nav>
 
-        <button class="menu-button" id="menuButton" aria-label="Open navigation">
+        <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-controls="nav">
             <span></span>
             <span></span>
             <span></span>
@@ -26,48 +31,81 @@
 
     <main>
         <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="small-label">GAME DEVELOPER</p>
+            <div class="hero-text">
+                <h1>Tristan<br>Germain</h1>
 
-                <h1>Tristan Germain</h1>
-
-                <h2>C++ / SFML</h2>
-
-                <p class="intro">
-                    I am a game development student passionate about programming
-                    and video games. I mainly work with C++,Unreal Engine and Custom Engine to create
-                    games and gameplay systems.
+                <p class="hero-role">
+                    Game programming student. I build games and gameplay systems
+                    in C++, Unreal Engine 5 and Unity.
                 </p>
 
-                <p class="intro">
-                    I enjoy learning through projects, experimenting with new
-                    ideas and improving my programming skills.
+                <p class="hero-intro">
+                    I learn by making projects: a platformer in C++, game jams and prototypes.
+                    Right now I'm working on game engines to understand how modern tools work.
                 </p>
 
-                <a class="main-button" href="#projects">See my projects</a>
+                <div class="hero-actions">
+                    <a class="button button--primary" href="#projects">See my projects</a>
+                    <a class="button" href="https://github.com/Tristan94-Germain" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
             </div>
+
+            <nav class="select" aria-label="Jump to a project">
+                <a class="tile" href="#biopulse" style="--i: 0">
+                    <span class="tile-frame">
+                        <img src="assets/thumbs/biopulse.jpg" alt="" width="800" height="600" loading="eager">
+                        
+                    </span>
+                    <span class="tile-name">BioPulse</span>
+                    <span class="tile-engine">C++ / SFML</span>
+                </a>
+                <a class="tile" href="#hunted-souls" style="--i: 1">
+                    <span class="tile-frame">
+                        <img src="assets/thumbs/huntedsouls.jpg" alt="" width="800" height="600" loading="eager">
+                        
+                    </span>
+                    <span class="tile-name">Hunted Souls</span>
+                    <span class="tile-engine">Unreal Engine 5</span>
+                </a>
+                <a class="tile" href="#kaboom-monsters" style="--i: 2">
+                    <span class="tile-frame">
+                        <img src="assets/thumbs/kaboommonsters.jpg" alt="" width="800" height="600" loading="eager">
+                        
+                    </span>
+                    <span class="tile-name">Kaboom Monsters</span>
+                    <span class="tile-engine">Unity</span>
+                </a>
+                <a class="tile" href="#divinities-shards" style="--i: 3">
+                    <span class="tile-frame">
+                        <img src="assets/thumbs/divinitiesshards.jpg" alt="" width="800" height="600" loading="eager">
+                        <span class="tile-badge">Prototype</span>
+                    </span>
+                    <span class="tile-name">Divinities Shards</span>
+                    <span class="tile-engine">Unreal Engine 5</span>
+                </a>
+            </nav>
         </section>
 
         <section class="section" id="projects">
-            <div class="section-title">
-                <span>01</span>
+            <header class="section-head">
                 <h2>Projects</h2>
-            </div>
+                <p>Four games, from a custom C++ platformer to Unreal Engine 5 and Unity.</p>
+            </header>
 
             <div class="projects">
-                <!-- PROJECT 01 - BIOPULSE -->
-                <article class="project project--featured" id="biopulse">
+                <article class="project" id="biopulse">
                     <div class="project-media" data-video-player>
-                        <video
-                            class="project-video"
-                            controls
-                            playsinline
-                            preload="none"
-                            poster="assets/biopulse/biopulse-gameplay-poster.jpg"
-                            src="assets/biopulse/biopulse-gameplay.mp4">
-                            Your browser does not support HTML5 video.
-                        </video>
-
+                        <div class="frame">
+                            <video
+                                class="project-video"
+                                controls
+                                playsinline
+                                preload="none"
+                                poster="assets/biopulse/biopulse-gameplay-poster.jpg"
+                                src="assets/biopulse/biopulse-gameplay.mp4">
+                                Your browser does not support HTML5 video.
+                            </video>
+                        </div>
                         <div class="video-tabs" role="tablist" aria-label="BioPulse videos">
                             <button
                                 class="video-tab active"
@@ -91,49 +129,41 @@
                     </div>
 
                     <div class="project-info">
-                        <p class="project-kind">2D Action Platformer · C++ / SFML</p>
                         <h3>BioPulse</h3>
-                        <p>
-                            An underwater action platformer in pixel art. The player explores
-                            a submarine laboratory through a series of rooms full of enemies,
-                            all the way to the lair of the Giant Jellyfish boss.
-                        </p>
 
-                        <ul class="project-features">
+                        <dl class="specs">
+                            <div><dt>Engine</dt><dd>C++ with SFML</dd></div>
+                            <div><dt>Genre</dt><dd>2D action platformer</dd></div>
+                            <div><dt>Platform</dt><dd>PC</dd></div>
+                        </dl>
+
+                        <p class="project-desc">An underwater action platformer in pixel art. The player explores a submarine laboratory through a series of rooms full of enemies, all the way to the lair of the Giant Jellyfish boss.</p>
+
+                        <ul class="features">
                             <li>Responsive movement: run, jump, dash, crouch, wall jump and ladders</li>
                             <li>Shooting system and a robot companion that turns into a platform</li>
                             <li>Three enemy types: crab, pufferfish and seahorse</li>
-                            <li>Multi-phase boss fight (laser beam, falling tentacles)</li>
-                            <li>Health &amp; collectible shells, fixed HUD</li>
+                            <li>Multi-phase boss fight with a laser beam and falling tentacles</li>
+                            <li>Health, collectible shells and a fixed HUD</li>
                             <li>Built-in tile-based level editor</li>
-                            <li>Menus, options, pause with stats and gamepad support</li>
+                            <li>Menus, options, pause screen with stats, and gamepad support</li>
                         </ul>
-
-                        <div class="tags">
-                            <span>C++</span>
-                            <span>SFML</span>
-                            <span>Gameplay</span>
-                            <span>Level Editor</span>
-                            <span>Boss Fight</span>
-                        </div>
-
-                        <a href="https://github.com/Morgane-Prevost/BioPulse" class="project-link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+                        <a href="https://github.com/Morgane-Prevost/BioPulse" class="project-link" target="_blank" rel="noopener noreferrer">Source code on GitHub</a>
                     </div>
                 </article>
-
-                <!-- PROJECT 02 - HUNTED SOULS -->
-                <article class="project project--featured" id="hunted-souls">
+                <article class="project" id="hunted-souls">
                     <div class="project-media" data-video-player>
-                        <video
-                            class="project-video"
-                            controls
-                            playsinline
-                            preload="none"
-                            poster="assets/huntedsouls/huntedsouls-gameplay-poster.jpg"
-                            src="assets/huntedsouls/huntedsouls-gameplay.mp4">
-                            Your browser does not support HTML5 video.
-                        </video>
-
+                        <div class="frame">
+                            <video
+                                class="project-video"
+                                controls
+                                playsinline
+                                preload="none"
+                                poster="assets/huntedsouls/huntedsouls-gameplay-poster.jpg"
+                                src="assets/huntedsouls/huntedsouls-gameplay.mp4">
+                                Your browser does not support HTML5 video.
+                            </video>
+                        </div>
                         <div class="video-tabs" role="tablist" aria-label="Hunted Souls videos">
                             <button
                                 class="video-tab active"
@@ -157,46 +187,39 @@
                     </div>
 
                     <div class="project-info">
-                        <p class="project-kind">First-Person Survival · Unreal Engine 5 · Game Jam</p>
                         <h3>Hunted Souls</h3>
-                        <p>
-                            A first-person survival game set in a haunted Paris at night.
-                            Armed with a glowing lantern, the player must survive as long
-                            as possible against the souls that roam the streets.
-                        </p>
 
-                        <ul class="project-features">
+                        <dl class="specs">
+                            <div><dt>Engine</dt><dd>Unreal Engine 5</dd></div>
+                            <div><dt>Genre</dt><dd>First-person survival</dd></div>
+                            <div><dt>Made for</dt><dd>Game jam</dd></div>
+                        </dl>
+
+                        <p class="project-desc">A first-person survival game set in a haunted Paris at night. Armed with a glowing lantern, the player must survive as long as possible against the souls that roam the streets.</p>
+
+                        <ul class="features">
                             <li>Three monsters: the Bell, the Marianne and the Books</li>
                             <li>Lantern flash that lights up the monsters</li>
                             <li>Smash cars to make resources drop</li>
                             <li>Inventory to store the collected resources</li>
                             <li>Main menu with start, load, settings and quit</li>
                         </ul>
-
-                        <div class="tags">
-                            <span>Unreal Engine 5</span>
-                            <span>Game Jam</span>
-                            <span>Survival</span>
-                            <span>First-Person</span>
-                        </div>
-
-                        <a href="https://github.com/dark-dylan-dev/GameJam_Ghost" class="project-link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+                        <a href="https://github.com/dark-dylan-dev/GameJam_Ghost" class="project-link" target="_blank" rel="noopener noreferrer">Source code on GitHub</a>
                     </div>
                 </article>
-
-                <!-- PROJECT 03 - KABOOM MONSTERS (mobile, vertical videos) -->
-                <article class="project project--featured project--mobile" id="kaboom-monsters">
+                <article class="project project--vertical" id="kaboom-monsters">
                     <div class="project-media" data-video-player>
-                        <video
-                            class="project-video"
-                            controls
-                            playsinline
-                            preload="none"
-                            poster="assets/kaboommonsters/kaboommonsters-gameplay-poster.jpg"
-                            src="assets/kaboommonsters/kaboommonsters-gameplay.mp4">
-                            Your browser does not support HTML5 video.
-                        </video>
-
+                        <div class="frame">
+                            <video
+                                class="project-video"
+                                controls
+                                playsinline
+                                preload="none"
+                                poster="assets/kaboommonsters/kaboommonsters-gameplay-poster.jpg"
+                                src="assets/kaboommonsters/kaboommonsters-gameplay.mp4">
+                                Your browser does not support HTML5 video.
+                            </video>
+                        </div>
                         <div class="video-tabs" role="tablist" aria-label="Kaboom Monsters videos">
                             <button
                                 class="video-tab active"
@@ -220,65 +243,53 @@
                     </div>
 
                     <div class="project-info">
-                        <p class="project-kind">Mobile Arcade · Unity · Game Jam</p>
                         <h3>Kaboom Monsters</h3>
-                        <p>
-                            A mobile arcade game made in Unity during a game jam. Slide to aim
-                            the cannon and fire bombs to blow up the monsters, wave after wave,
-                            all the way to the boss.
-                        </p>
 
-                        <p class="project-role">
-                            <strong>My role:</strong> game flow and UI: power-ups, coins,
-                            screens and pause menu.
-                        </p>
+                        <dl class="specs">
+                            <div><dt>Engine</dt><dd>Unity (C#)</dd></div>
+                            <div><dt>Genre</dt><dd>Mobile arcade</dd></div>
+                            <div><dt>Made for</dt><dd>Game jam</dd></div>
+                            <div><dt>My role</dt><dd>Game flow and UI: power-ups, coins, screens and pause menu</dd></div>
+                        </dl>
 
-                        <ul class="project-features">
+                        <p class="project-desc">A mobile arcade game made in Unity during a game jam. Slide to aim the cannon and fire bombs to blow up the monsters, wave after wave, all the way to the boss.</p>
+
+                        <ul class="features">
                             <li>Waves of monsters ending with a boss fight</li>
                             <li>Three power-ups: Pierce, Burst and Power</li>
                             <li>Coins and a shop with power-ups and cannon skins</li>
                             <li>Rewarded ads: free power-ups and x2 coins on victory</li>
                             <li>Title screen, pause menu and victory screen</li>
                         </ul>
-
-                        <div class="tags">
-                            <span>Unity</span>
-                            <span>C#</span>
-                            <span>Mobile</span>
-                            <span>Game Jam</span>
-                            <span>UI</span>
-                        </div>
                     </div>
                 </article>
-
-                <!-- PROJECT 04 - DIVINITIES SHARDS (prototype) -->
-                <article class="project project--featured" id="divinities-shards">
+                <article class="project" id="divinities-shards">
                     <div class="project-media">
-                        <video
-                            class="project-video"
-                            controls
-                            playsinline
-                            preload="none"
-                            poster="assets/divinitiesshards/divinitiesshards-poster.jpg"
-                            src="assets/divinitiesshards/divinitiesshards-gameplay.mp4">
-                            Your browser does not support HTML5 video.
-                        </video>
+                        <div class="frame">
+                            <video
+                                class="project-video"
+                                controls
+                                playsinline
+                                preload="none"
+                                poster="assets/divinitiesshards/divinitiesshards-poster.jpg"
+                                src="assets/divinitiesshards/divinitiesshards-gameplay.mp4">
+                                Your browser does not support HTML5 video.
+                            </video>
+                        </div>
                     </div>
 
                     <div class="project-info">
-                        <p class="project-kind">
-                            <span class="project-badge">Prototype</span>
-                            Creature RPG · Unreal Engine 5
-                        </p>
-                        <h3>Divinities Shards</h3>
-                        <p>
-                            A prototype of a creature-collecting RPG set among Greek-style ruins
-                            on a Mediterranean island. Explore, follow your missions, collect items
-                            and fight wild creatures in turn-based battles. This is an early
-                            prototype focused on the core gameplay systems.
-                        </p>
+                        <h3>Divinities Shards <span class="badge">Prototype</span></h3>
 
-                        <ul class="project-features">
+                        <dl class="specs">
+                            <div><dt>Engine</dt><dd>Unreal Engine 5</dd></div>
+                            <div><dt>Genre</dt><dd>Creature-collecting RPG</dd></div>
+                            <div><dt>Status</dt><dd>Prototype</dd></div>
+                        </dl>
+
+                        <p class="project-desc">A prototype of a creature-collecting RPG set among Greek-style ruins on a Mediterranean island. Explore, follow your missions, collect items and fight wild creatures in turn-based battles. This is an early prototype focused on the core gameplay systems.</p>
+
+                        <ul class="features">
                             <li>Third-person exploration with missions and NPC dialogue</li>
                             <li>Turn-based battles: attack, switch creature, use the bag or run away</li>
                             <li>Team of up to six creatures</li>
@@ -286,69 +297,39 @@
                             <li>Menu with team, creature dex, profile, save and settings</li>
                             <li>Settings: sound, game speed and auto-save</li>
                         </ul>
-
-                        <div class="tags">
-                            <span>Unreal Engine 5</span>
-                            <span>Prototype</span>
-                            <span>RPG</span>
-                            <span>Turn-Based</span>
-                        </div>
-
-                        <a href="https://github.com/Najimandroid/DivinitiesShards" class="project-link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+                        <a href="https://github.com/Najimandroid/DivinitiesShards" class="project-link" target="_blank" rel="noopener noreferrer">Source code on GitHub</a>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section class="section about">
-            <div class="section-title">
-                <span>02</span>
+        <section class="section about" id="about">
+            <div class="about-text">
                 <h2>About me</h2>
-            </div>
-
-            <div class="about-content">
                 <p>
-                    I am currently studying game development and building projects
-                    to improve my skills in programming, gameplay and game architecture.
+                    I am studying game development and building projects to improve my skills
+                    in programming, gameplay and game architecture.
                 </p>
-
                 <p>
-                   My primary language is C++. 
-                   I am currently working on game engines to understand how modern tools work and to be able to create better video games.
+                    My main language is C++. I am currently working on game engines to understand
+                    how modern tools work, so I can make better games.
                 </p>
             </div>
-        </section>
 
-        <section class="section" id="links">
-            <div class="section-title">
-                <span>03</span>
-                <h2>My Links</h2>
+            <div class="contact" id="links">
+                <h2>Contact</h2>
+                <ul>
+                    <li><span>Email</span><a href="mailto:tristangermain94@gmail.com">tristangermain94@gmail.com</a></li>
+                    <li><span>GitHub</span><a href="https://github.com/Tristan94-Germain" target="_blank" rel="noopener noreferrer">github.com/Tristan94-Germain</a></li>
+                    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/tristan-germain" target="_blank" rel="noopener noreferrer">linkedin.com/in/tristan-germain</a></li>
+                </ul>
             </div>
-
-            <div class="links">
-                <!-- Replace these links with your real profiles -->
-                <a href="https://github.com/Tristan94-Germain" target="_blank" rel="noopener noreferrer">
-                    <span>GitHub</span>
-                    <span>→</span>
-                </a>
-
-                <a href="https://www.linkedin.com/in/tristan-germain" target="_blank" rel="noopener noreferrer">
-                    <span>LinkedIn</span>
-                    <span>→</span>
-                </a>
-
-             <div class="link-item">
-        <span>Email</span>
-        <span>tristangermain94@gmail.com</span>
-    </div>
-
-</div>
         </section>
     </main>
 
     <footer class="footer">
         <span>© 2026 Tristan Germain</span>
-        <span>Game Developer</span>
+        <a href="#home">Back to top</a>
     </footer>
 
     <script src="script.js"></script>
